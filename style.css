@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.box {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  width: 100%;
+  height: 600px;
+  padding: 50px;
+}
+
+/* Linear Gradient | Direction left, right, top, bottom */
+.box-1 {
+  background-image: linear-gradient(to left, yellow, blue);
+  background-image: linear-gradient(to right, yellow, blue);
+  background-image: linear-gradient(to top, yellow, blue);
+  background-image: linear-gradient(to bottom, yellow, blue);
+}
+
+/* Linear Gradient | Deg */
+.box-2 {
+  background-image: linear-gradient(180deg, red, blue);
+  background-image: linear-gradient(270deg, red, blue);
+  background-image: linear-gradient(360deg, red, blue);
+  background-image: linear-gradient(450deg, red, blue);
+}
+
+/* A lof of colors */
+.box-3 {
+  background-image: linear-gradient(to right, green, red, blue, yellow);
+}
+
+/* White and Red */
+.box-4 {
+  background-image: linear-gradient(to right, white, red);
+  background-image: linear-gradient(to left, white, red);
+}
+
+/* % */
+.box-5 {
+  background-image: linear-gradient(to right, white, black);
+  background-image: linear-gradient(to right, white 10%, black);
+  background-image: linear-gradient(to right, white 20%, black);
+  background-image: linear-gradient(to right, white 30%, black);
+}
+
+.box-6 {
+  background-image: repeating-linear-gradient(140deg, red 20%, green 30%);
+}
